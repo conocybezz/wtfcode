@@ -61,7 +61,7 @@ const Path = React.forwardRef<
 
       setLoading(false);
       field.handleBlur();
-    }, [field, setLoading, title, type]);
+    }, [field, setLoading, title, type, mode, defaultFileName]);
 
     const clearValue = useCallback(() => {
       field.handleChange("");
