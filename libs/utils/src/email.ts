@@ -78,6 +78,7 @@ export async function getEmailOptions<Key extends keyof typeof templates>(
   const html = await pretty(
     await render(
       templates[template].component({
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
         ...((props || {}) as any),
         locale: account.language || "en",
         locales,
